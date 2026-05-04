@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  /* Core palette — clean whites and slates */
+  --bg-primary:    #f8f9fb;
+  --bg-surface:    #ffffff;
+  --bg-elevated:   #ffffff;
+  --border:        #e4e7ec;
+  --border-hover:  #cdd1d8;
+
+  /* Text */
+  --text-primary:   #0f1623;
+  --text-secondary: #4b5563;
+  --text-muted:     #9ca3af;
+
+  /* Brand — a calm medical blue */
+  --brand:          #2563eb;
+  --brand-dark:     #1d4ed8;
+  --brand-light:    #eff6ff;
+  --brand-ring:     #bfdbfe;
+
+  /* Status colours (muted, not neon) */
+  --green:   #16a34a;
+  --green-bg: #f0fdf4;
+  --yellow:  #ca8a04;
+  --yellow-bg: #fefce8;
+  --orange:  #ea580c;
+  --orange-bg: #fff7ed;
+  --red:     #dc2626;
+  --red-bg:  #fef2f2;
+
+  /* Sidebar */
+  --sidebar-bg:     #ffffff;
+  --sidebar-border: #e4e7ec;
+  --sidebar-active: #eff6ff;
+  --sidebar-active-text: #1d4ed8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+/* Focus ring */
+*:focus-visible {
+  outline: 2px solid var(--brand-ring);
+  outline-offset: 2px;
+}
